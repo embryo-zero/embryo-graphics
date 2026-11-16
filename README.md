@@ -1,3 +1,10 @@
+<!-- embryo-brand -->
+# Embryo Graphics
+
+**Embryo Graphics** is Embryo-Zero's fork of [Graphite](https://github.com/GraphiteEditor/Graphite), made by Embryo Zero Backyard Data Center Corporation. Our changes are on the `embryo` branch; see [EMBRYO.md](EMBRYO.md), [LEGAL.md](LEGAL.md) and [CHANGES-EMBRYO.md](CHANGES-EMBRYO.md). The original project's README follows unchanged, with its authors' credits.
+
+---
+
 <a href="https://graphite.art/">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/9366c148-4405-484f-909a-9a3526eb9209">
