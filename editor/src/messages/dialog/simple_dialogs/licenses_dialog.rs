@@ -24,7 +24,7 @@ impl DialogLayoutHolder for LicensesDialog {
 				}
 				.into()
 			}),
-			("GraphiteLogo", "Branding License", || {
+			("GraphiteLogo", "Icons: Material Design, Apache-2.0", || {
 				FrontendMessage::TriggerVisitLink {
 					url: "https://graphite.art/license#branding".into(),
 				}
@@ -60,7 +60,7 @@ impl LayoutHolder for LicensesDialog {
 		let description = description.trim();
 
 		Layout(vec![
-			LayoutGroup::row(vec![TextLabel::new("Graphite is free, open source software").bold(true).widget_instance()]),
+			LayoutGroup::row(vec![TextLabel::new("Embryo Graphics (based on Graphite) is free, open source software").bold(true).widget_instance()]),
 			LayoutGroup::row(vec![TextLabel::new(description).multiline(true).widget_instance()]),
 		])
 	}

@@ -62,15 +62,15 @@ impl LayoutHolder for MenuBarMessageHandler {
 		let reset_node_definitions_on_open = self.reset_node_definitions_on_open;
 		let make_path_editable_is_allowed = self.make_path_editable_is_allowed;
 
-		let about = MenuListEntry::new("About Graphite…")
+		let about = MenuListEntry::new("About Embryo Graphics…")
 			.label({
 				#[cfg(not(target_os = "macos"))]
 				{
-					"About Graphite…"
+					"About Embryo Graphics…"
 				}
 				#[cfg(target_os = "macos")]
 				{
-					"About Graphite"
+					"About Embryo Graphics"
 				}
 			})
 			.icon("GraphiteLogo")
@@ -83,22 +83,22 @@ impl LayoutHolder for MenuBarMessageHandler {
 
 		let menu_bar_buttons = vec![
 			#[cfg(not(target_os = "macos"))]
-			TextButton::new("Graphite")
+			TextButton::new("Embryo Graphics")
 				.label("")
 				.flush(true)
 				.icon("GraphiteLogo")
-				.on_commit(|_| FrontendMessage::TriggerVisitLink { url: "https://graphite.art".into() }.into())
+				.on_commit(|_| FrontendMessage::TriggerVisitLink { url: "https://embryo-zero.com".into() }.into())
 				.widget_instance(),
 			#[cfg(target_os = "macos")]
-			TextButton::new("Graphite")
+			TextButton::new("Embryo Graphics")
 				.label("")
 				.flush(true)
 				.menu_list_children(vec![
 					vec![about],
 					vec![preferences],
 					vec![
-						MenuListEntry::new("Hide Graphite")
-							.label("Hide Graphite")
+						MenuListEntry::new("Hide Embryo Graphics")
+							.label("Hide Embryo Graphics")
 							.tooltip_shortcut(action_shortcut!(AppWindowMessageDiscriminant::Hide))
 							.on_commit(|_| AppWindowMessage::Hide.into()),
 						MenuListEntry::new("Hide Others")

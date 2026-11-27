@@ -1,6 +1,6 @@
 export async function registerServiceWorker() {
 	try {
-		const registration = await navigator.serviceWorker.register("/service-worker.js", { scope: "/" });
+		const registration = await navigator.serviceWorker.register("./service-worker.js", { scope: "./" });
 
 		// When a new service worker is found, auto-reload once it activates
 		registration.addEventListener("updatefound", () => {

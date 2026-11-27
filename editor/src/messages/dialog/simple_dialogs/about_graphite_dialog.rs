@@ -10,7 +10,7 @@ pub struct AboutGraphiteDialog {
 
 impl DialogLayoutHolder for AboutGraphiteDialog {
 	const ICON: &'static str = "GraphiteLogo";
-	const TITLE: &'static str = "About Graphite";
+	const TITLE: &'static str = "About Embryo Graphics";
 
 	fn layout_buttons(&self) -> Layout {
 		let widgets = vec![TextButton::new("OK").emphasized(true).on_update(|_| DialogMessage::Close.into()).widget_instance()];
@@ -21,7 +21,7 @@ impl DialogLayoutHolder for AboutGraphiteDialog {
 	fn layout_column_2(&self) -> Layout {
 		let links = [
 			("Heart", "Donate", "https://graphite.art/donate/"),
-			("GraphiteLogo", "Website", "https://graphite.art"),
+			("GraphiteLogo", "Based on Graphite", "https://graphite.art"),
 			("Volunteer", "Volunteer", "https://graphite.art/volunteer/"),
 			("Credits", "Credits", "https://github.com/GraphiteEditor/Graphite/graphs/contributors"),
 		];
